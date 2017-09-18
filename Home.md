@@ -40,5 +40,17 @@
 ->이 후 string 형식으로 msg_out 으로 return.  
   
 ***
+
+## [09/18]
+### 1. 장소 및 시간  
+3공학관 스터디룸  
+19:30 ~ 20:15
+
+### 2. 스터디 내용  
+**:: 핵심 로직(JarameeMain)의 parameter 협의 **  
+- input은 String, output 역시 String 하나로 주고받기로 통일
+- 자연어 내부 로직의 parameter는 동철이(input)와 준호(output) 가 협의
+  
+***
 ### < 진행도 >  
 (09/10) 카카오톡 봇 친구 '자람이' 생성
