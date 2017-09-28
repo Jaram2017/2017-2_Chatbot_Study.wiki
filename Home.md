@@ -1,1 +1,13 @@
-Welcome to the jaram-chatbot-study wiki!
+# 2017-2 Jaram Study - Making Chatbot (자람이)
+**스터디장 : 정병길  
+스터디원 : 박동철, 최준호**
+***
+### <역할 분담>  
+정병길 : 명령어 구현 및 통신 처리  
+박동철 : 자연어 처리 - input message 의 형태 분석 및 의미 파악  
+최준호 : 자연어 처리 - output message 의 문장 구현  
+
+***
+### < 진행도 >  
+(09/10) 카카오톡 봇 친구 '자람이' 생성
+(09/16) 병길 - 명령어 프레임 완성
